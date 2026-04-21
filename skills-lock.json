@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "google-ads-manager": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "computedHash": "821d4199d97cae69dc1ec42a92ed991510a7e1010766dda8c2f4eaa472fd34b5"
+    }
+  }
+}
